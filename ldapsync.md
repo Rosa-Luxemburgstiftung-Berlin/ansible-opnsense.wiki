@@ -58,10 +58,10 @@ For the interested, her a short howto:
      # ldap fields to fetch and map to opn user
      # map of opnsense user field -> ldap field
      opn_sync_users_ldap_fields:
-     name: sAMAccountName
-     descr: cn
-     email: mail
-     uuid: objectGUID
+       name: sAMAccountName
+       descr: cn
+       email: mail
+       uuid: objectGUID
      ```
      more details can be found in the README file of the role [ansible-opnsense](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense) and the [dafaults var file](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense/blob/main/defaults/main.yml)
   7. run `ansible-playbook -t facts,fetch,user,unset,copy -D firewalls.yml`
