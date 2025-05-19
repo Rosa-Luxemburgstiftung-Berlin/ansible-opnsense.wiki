@@ -63,7 +63,7 @@ For the interested, her a short howto:
        email: mail
        uuid: objectGUID
      ```
-     more details can be found in the README file of the role [ansible-opnsense](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense) and the [dafaults var file](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense/blob/main/defaults/main.yml)
+     more details can be found in the README file of the role [ansible-opnsense](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense) and the [defaults var file](https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense/blob/main/defaults/main.yml)
   7. run `ansible-playbook -t facts,fetch,user,unset,copy -D firewalls.yml`
      the tasks `facts,fetch,user,unset,copy` are the minimal set of tasks required.
   8. enjoy
