@@ -69,3 +69,5 @@ For the interested, her a short howto:
   8. enjoy
 
 Hope this might be of some help ...
+
+If you encounter problems, use `ansible-playbook -v -e nolog_ldapusersync=false ...` to get debug output.
